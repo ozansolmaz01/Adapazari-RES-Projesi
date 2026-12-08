@@ -33,6 +33,6 @@ Kod, 12 ham EPİAŞ CSV dosyasını `veriler/ham` klasöründen okur, saatleri d
 - EPİAŞ 29.12.2025 günlük raporu, s. 9 (basılı sayfa): https://www.epias.com.tr/wp-content/uploads/2025/12/epias-bulten-29.12.2025.pdf
 - 14030 sayılı EPDK kararı (2026 başlangıcı): https://www.lexpera.com.tr/resmi-gazete/metin/enerji-piyasasi-duzenleme-kurulunun-11-12-2025-tarihli-ve-14030-sayili-karari-33122
 
-Yapay zekâ kullanımı: ChatGPT; yöntem tasarımı, kod geliştirme, veri kontrolleri, hesaplamalar, görseller, kaynak araştırması ve rapor taslağı. Kullanıcı ham verileri temin etmiştir. Teslimden önce sonuçlar ve veri paylaşım izinleri öğrenci tarafından kontrol edilmelidir.
+Yapay zekâ kullanımı: ChatGPT; yöntem tasarımı, kod geliştirme, veri kontrolleri, hesaplamalar, görseller, kaynak araştırması ve raporun hazırlanması. Kullanıcı ham verileri temin etmiştir. 8 Aralık 2026 tarihinde ana Python kodu yeniden çalıştırılmış ve yıllık özet sonuçlarının önceki sürümle birebir aynı olduğu doğrulanmıştır. Ham verilerin santral filtresi ve paylaşım izinleri bu yazılımsal kontrolün kapsamı dışındadır.
 
-Raporu yeniden oluşturmak için `python rapor_olustur.py` çalıştırılabilir. Öğrenci adı, numarası ve Git deposu bağlantısı rapor kaynak dosyasında düzenlenebilir.
+Raporu yeniden oluşturmak için `python rapor_olustur.py` çalıştırılabilir. Öğrenci numarası, yalnızca kişisel teslim kopyası için `--ogrenci-no` seçeneğiyle eklenebilir.
